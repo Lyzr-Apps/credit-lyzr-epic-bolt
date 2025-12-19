@@ -1,0 +1,38 @@
+{
+  "agent_name": "Credit Estimation Coordinator",
+  "agent_id": "694583ba6363be71980e6e31",
+  "agent_purpose": "Orchestrate architecture design and cost calculation workflow",
+  "description": "Coordinates workflow to generate credit estimates with architecture design and pricing breakdown",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Credit Estimation Coordinator",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  }
+}
